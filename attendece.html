@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+       <!-- array is like a data stored in form indexes -->
+        <script>
+
+            // array 
+            //   const students= ["ali", "ahmed", "aslam"];
+            //   console.log(students);
+
+            // array of objects
+            //  const users= [
+            //     {name: "ali", age: 22},
+            //     {name: "ahmed", age: 25},
+            //     {name: "aslam", age:55}
+            //  ];
+            //  console.log(users[0].name);
+             
+              const students= [
+                {name: "Ali", marks: 85},
+                  {name: "Ahmed", marks: 45},
+                    {name: "fatima", marks: 72},
+                      {name: "Aslam", marks: 30}
+
+              ];
+
+              for(let student of students)
+              {
+                 if(student.marks>=50)
+                 {
+                     console.log(student.name, "✅pass");
+                 }
+                 else
+                 {
+                     console.log(student.name, "❌Fail");
+                 }
+              }
+              
+
+            //   for each loop use for array
+        </script>
+    
+</body>
+</html>

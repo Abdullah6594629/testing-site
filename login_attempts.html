@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     
+</head>
+<body>
+      <script>
+             let attempt= 0;
+             let correctPassword ="1234";
+              
+               while(attempt<3)
+                {
+                     let userInput = prompt("Enter your password");
+                       if(userInput === correctPassword)
+                       {
+                         alert("Login Successful !");
+                         break;
+                       }
+                       else
+                       {
+                         attempt++;
+                        alert("Wrong password");
+                       }
+                       if(attempt === 3)
+                       {
+                        alert("Account locked !");
+                        
+                       }
+                }
+      </script>
+    
+</body>
+</html>
